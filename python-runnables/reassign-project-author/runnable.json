@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "label": "Reassign Projects from Disabled Users",
+    "description": "Find all projects whose owner is a disabled user and reassign them to an active user.",
+    "icon": "icon-user"
+  },
+  "paramsPythonSetup": "params_helper.py",
+  "resultType": "HTML",
+  "resultLabel": "Reassignment Results",
+  "params": [
+    {
+      "name": "new_owner",
+      "type": "SELECT",
+      "label": "New Owner",
+      "description": "Active user who will become the new owner of all affected projects.",
+      "mandatory": true,
+      "getChoicesFromPython": true
+    },
+    {
+      "name": "dry_run",
+      "type": "BOOLEAN",
+      "label": "Dry Run",
+      "description": "Preview changes without applying them. Uncheck to apply.",
+      "defaultValue": true
+    }
+  ]
+}

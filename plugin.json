@@ -1,0 +1,12 @@
+{
+  "id": "user-management-utils",
+  "version": "1.0.0",
+  "meta": {
+    "label": "User Management Utilities",
+    "description": "Admin macros for user management tasks on a Dataiku DSS instance.",
+    "icon": "icon-user",
+    "licenseInfo": "Apache Software License",
+    "url": "https://github.com/dataiku/dataiku-cli",
+    "tags": ["admin", "users", "maintenance"]
+  }
+}
